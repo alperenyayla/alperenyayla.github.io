@@ -4,16 +4,20 @@
 
   const consentKey = 'analytics-consent';
   const settings = document.createElement('section');
-  settings.className = 'position-fixed bottom-0 end-0 m-3 p-3 small bg-white text-dark border rounded shadow';
-  settings.style.cssText = 'width: min(24rem, calc(100% - 2rem)); z-index: 1080;';
-  settings.setAttribute('aria-labelledby', 'analytics-settings-title');
+  settings.className = 'position-fixed bottom-0 end-0 m-2 px-2 py-1 bg-white text-dark border border-dark';
+  settings.style.cssText = 'max-width: calc(100% - 1rem); z-index: 1080; font-size: .8rem;';
+  settings.setAttribute('aria-label', 'Analytics cookies');
   settings.innerHTML = `
-    <h2 id="analytics-settings-title" class="h6">Analytics cookies</h2>
-    <p>Google Analytics measures visits, page views and traffic sources.
-    You can change your choice any time at
-    <a href="/?privacy=1">alperenyayla.github.io/?privacy=1</a>.</p>
-    <button type="button" class="btn btn-sm btn-outline-secondary">Allow analytics</button>
-    <button type="button" class="btn btn-sm btn-outline-secondary">Reject analytics</button>
+    <div class="d-flex flex-wrap align-items-center gap-2">
+      <span>Analytics cookies</span>
+      <button type="button" class="btn btn-link btn-sm p-1">Allow</button>
+      <button type="button" class="btn btn-link btn-sm p-1">Reject</button>
+    </div>
+    <details>
+      <summary>Details</summary>
+      <p class="mb-0">Google Analytics measures visits, page views and traffic sources.
+      <a href="/?privacy=1">Change your choice</a> at any time.</p>
+    </details>
     <p class="mb-0" role="status"></p>
   `;
 
