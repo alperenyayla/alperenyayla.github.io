@@ -6,7 +6,7 @@
   const settings = document.createElement('details');
   settings.className = 'container my-3 small';
   settings.innerHTML = `
-    <summary>Analytics preferences</summary>
+    <summary>Privacy settings</summary>
     <p>With your permission, this site uses Google Analytics cookies to measure
     visits, page views and traffic sources. You can change your choice here at
     any time.</p>
@@ -43,7 +43,6 @@
   allow.disabled = consent === 'granted';
   disable.disabled = consent === 'denied';
   status.textContent = consent === 'granted' ? 'Analytics is enabled.' : 'Analytics is off.';
-  settings.open = consent !== 'granted' && consent !== 'denied';
   if (consent !== 'granted') return;
 
   window.dataLayer = window.dataLayer || [];
