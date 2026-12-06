@@ -58,6 +58,8 @@
   --bs-body-color: #eceef3;
   --bs-body-color-rgb: 236, 238, 243;
   --bs-border-color: #fff;
+  --section-line-color: #ffffff;
+  --publication-line-color: #555963;
   --bs-link-color: #ff9b62;
   --bs-link-color-rgb: 255, 155, 98;
   --bs-link-hover-color: var(--bs-link-color);
@@ -75,10 +77,6 @@
 
 [data-bs-theme="dark"] :is(.navbar-inner, .footer, .card-index, .img-main) {
   border-color: var(--bs-border-color);
-}
-
-[data-bs-theme="dark"] :is(.main-title-border, .publication-text) {
-  border-bottom: 1px solid #555963;
 }
 
 [data-bs-theme="dark"] :is(.bi, .footer-text, .nav-link, .active-nav, .introduction-text) {
