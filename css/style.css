@@ -137,7 +137,7 @@ body{
 }
 
 .main-title-border{
-    border-bottom: 0.25px solid;
+    border-bottom: 0.25px solid var(--section-line-color, currentColor);
 }
 
 .main-click-title{
@@ -298,6 +298,7 @@ body{
 }
 
 .publication-text{
+    border-bottom: 0;
     font-family: "forma-djr-display", sans-serif;
     font-weight: 500;
     font-style: normal;
@@ -305,7 +306,35 @@ body{
 }
 
 .publication-body:not(:last-child) > .publication-text{
-    border-bottom: 0.25px solid rgb(226, 216, 216);
+    border-bottom: 0.25px solid var(--publication-line-color, #e2d8d8);
+}
+
+@media (prefers-color-scheme: dark) {
+    .research-page {
+        color-scheme: dark;
+        --section-line-color: #ffffff;
+        --publication-line-color: #707070;
+        background-color: #121212;
+        color: #eeeeee;
+    }
+
+    .research-page .card,
+    .research-page #footer {
+        background-color: inherit;
+        color: inherit;
+    }
+
+    .research-page :is(.navbar-brand, .nav-link, .bi, .introduction-text, .footer-text) {
+        color: inherit;
+    }
+
+    .research-page :is(.btn-title, .journal-name, .basic-link, .navigation-text-showhide) {
+        color: #a5b8ff;
+    }
+
+    .research-page :is(.navigation-text, .research-profiles, .latest-title-link) {
+        color: #ffad80;
+    }
 }
 
 .publication-info{
