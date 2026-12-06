@@ -297,24 +297,15 @@ body{
     width: 100%; /* Allow the full-text span to take up full width of the container */
 }
 
-.publication-body{
-    border-bottom: 0px solid black;
-}
-
 .publication-text{
-    border-bottom: 0.25px solid rgb(226, 216, 216);
     font-family: "forma-djr-display", sans-serif;
     font-weight: 500;
     font-style: normal;
     letter-spacing: 0.075cap;
 }
 
-.publication-text-last{
-    border-bottom: 0px solid rgb(226, 216, 216);
-    font-family: "forma-djr-display", sans-serif;
-    font-weight: 500;
-    font-style: normal;
-    letter-spacing: 0.075cap;
+.publication-body:not(:last-child) > .publication-text{
+    border-bottom: 0.25px solid rgb(226, 216, 216);
 }
 
 .publication-info{
